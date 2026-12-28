@@ -29,13 +29,13 @@ I studied accounting and management in Fes, then spent the Covid years teaching 
 
 ## What I work with
 
-| | |
-|---|---|
-| **Automate** | n8n, Claude skills, Codex |
-| **Build** | Next.js, React, TypeScript, Tailwind CSS, WordPress, Shopify |
-| **Generate** | Higgsfield, Google Flow, Nano Banana, ElevenLabs |
-| **Design** | Photoshop, Illustrator, Figma |
-| **Edit** | Premiere Pro, After Effects, DaVinci Resolve |
+<table>
+  <tr><td><b>Automate</b></td><td>n8n, Claude skills, Codex</td></tr>
+  <tr><td><b>Build</b></td><td>Next.js, React, TypeScript, Tailwind CSS, WordPress, Shopify</td></tr>
+  <tr><td><b>Generate</b></td><td>Higgsfield, Google Flow, Nano Banana, ElevenLabs</td></tr>
+  <tr><td><b>Design</b></td><td>Photoshop, Illustrator, Figma</td></tr>
+  <tr><td><b>Edit</b></td><td>Premiere Pro, After Effects, DaVinci Resolve</td></tr>
+</table>
 
 ## Say hello
 
